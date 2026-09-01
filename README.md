@@ -24,3 +24,6 @@ A comprehensive collection of T-SQL analytical reports, data manipulation (DML) 
 * **Q9: Departmental Grouping Analysis** - Evaluates organizational structure by grouping and filtering departments by group name counts.
 * **Q10: Filtered Employee Personnel Report** - Retrieves personnel hired post-2010 within operational department groups.
 
+### Project Resources
+* **[GitHub SQL Main Script (AdventureWorks Sales Analysis)](https://github.com/TalDruker/SQL-Sales-Analysis/blob/main/project_Tal_Druker.sql)** - View the core analytical queries, joins, and DML maintenance scripts.
+* **[GitHub SQL Maintenance Script (AdventureWorks)](https://github.com/TalDruker/SQL-Sales-Analysis/blob/main/script_Tal_Druker.sql)** - Explore the supporting database maintenance, data recovery, and synchronization scripts.
